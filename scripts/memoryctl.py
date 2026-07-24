@@ -10,7 +10,7 @@ import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 
-IGNORE = {".git", ".project-memory", "node_modules", "dist", "build", ".venv", "venv", "__pycache__", ".next"}
+IGNORE = {".git", ".project-memory", "node_modules", "dist", "build", ".venv", "venv", "__pycache__", ".pytest_cache", "htmlcov", "coverage", ".next"}
 DIRS = ["contracts", "evidence", "fixtures", "golden", "verify", "adr", "reports", "proposals"]
 TEMPLATES = {
     "START-HERE.md": "# Start here\n\nStatus: Incomplete\n\n1. Read [REBUILD.md](REBUILD.md).\n2. Read [SPEC.md](SPEC.md).\n3. Read only the contracts required by the current rebuild phase.\n4. Run each phase verifier; do not change contracts, fixtures, or golden results to hide a failure.\n\nKnown gaps: see [gaps.md](gaps.md).\n",
