@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Memory"
+  short_description: "Build lean, verifiable project reconstruction memory."
+  default_prompt: "Use $project-memory to capture or audit a project reconstruction package."
